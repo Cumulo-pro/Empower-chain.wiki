@@ -1,6 +1,4 @@
 
-
-
 <h3 id="instalation">🛠 Manual installation</h3>
   <h4>Updating packages & installing dependencies</h4>
   <pre>sudo apt update && sudo apt upgrade -y<br>
